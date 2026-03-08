@@ -1,0 +1,25 @@
+{"timestamp":"2026-03-08T17:33:24.803566Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-08T17:33:24.806785Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T17:33:24.881962Z","level":"info","event":"→ Conectando em postgres:5432/airflow","logger":"root","filename":"load_data.py","lineno":20}
+{"timestamp":"2026-03-08T17:33:24.918962Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/weather_dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-08T17:33:24.919405Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/weather_dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-08T17:33:24.953156Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:24.953989Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:24.954723Z","level":"info","event":"Current task name:transform","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:24.955371Z","level":"info","event":"Dag name:weather_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:24.956531Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:24.957170Z","level":"info","event":" Iniciando transformações","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:24.955579Z","level":"info","event":"→ Criando DataFrame do arquivos JSON...","logger":"root","filename":"transform_data.py","lineno":41}
+{"timestamp":"2026-03-08T17:33:24.967888Z","level":"info","event":"\n DataFrame criado com 1 linha(s)","logger":"root","filename":"transform_data.py","lineno":51}
+{"timestamp":"2026-03-08T17:33:24.970802Z","level":"info","event":"\n Coluna 'weather' normalizada - 31 colunas","logger":"root","filename":"transform_data.py","lineno":65}
+{"timestamp":"2026-03-08T17:33:24.971138Z","level":"info","event":"\n→ Removendo colunas:  ['weather', 'weather_icon', 'sys.type']","logger":"root","filename":"transform_data.py","lineno":69}
+{"timestamp":"2026-03-08T17:33:24.972530Z","level":"info","event":"\n→ Colunas removidas -  28 colunas restantes","logger":"root","filename":"transform_data.py","lineno":71}
+{"timestamp":"2026-03-08T17:33:24.972713Z","level":"info","event":"\n→ Renomeando 26 colunas...","logger":"root","filename":"transform_data.py","lineno":75}
+{"timestamp":"2026-03-08T17:33:24.973495Z","level":"info","event":"Colunas renomeadas","logger":"root","filename":"transform_data.py","lineno":77}
+{"timestamp":"2026-03-08T17:33:24.973596Z","level":"info","event":"\n→ Convertendo colunas para datetime: ['datetime', 'sunrise', 'sunset']","logger":"root","filename":"transform_data.py","lineno":81}
+{"timestamp":"2026-03-08T17:33:24.977684Z","level":"info","event":"Colunas convertidas para datetime\n","logger":"root","filename":"transform_data.py","lineno":84}
+{"timestamp":"2026-03-08T17:33:24.977866Z","level":"info","event":"Transformações concluídas\n","logger":"root","filename":"transform_data.py","lineno":94}
+{"timestamp":"2026-03-08T17:33:25.102875Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-08T17:33:25.235178Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:25.237029Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-08T17:33:25.239878Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): transform>","logger":"task.stdout"}
